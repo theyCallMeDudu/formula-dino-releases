@@ -1,6 +1,6 @@
-# Formula Dino — downloads (versão de demonstração)
+# Formula Dino — downloads (versão de teste)
 
-Corrida de karts low-poly com dinossauros. **Versão de teste, não comercial.** O nome é provisório e não tem afiliação com outras marcas. Todos os direitos reservados; não redistribuir. O código do jogo foi escrito com assistência de IA.
+Corrida de karts low-poly com dinossauros. **Versão de teste, não comercial.** O jogo não tem afiliação com outras marcas. Todos os direitos reservados; não redistribuir. O código do jogo foi escrito com assistência de IA.
 
 ## Baixar (sempre a versão mais nova)
 - **Windows (64 bits):** https://github.com/theyCallMeDudu/formula-dino-releases/releases/latest/download/FormulaDino-windows.zip
